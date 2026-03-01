@@ -1,0 +1,4 @@
+*.pdf
+*.svg
+.DS_Store
+Thumbs.db
